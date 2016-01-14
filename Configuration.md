@@ -39,11 +39,13 @@ widgets:
 # Search
 search:
     swiftype: # enter swiftype install key here
+    baidu: false # you need to disable other search engines to use Baidu search, options: true, false
 
 # Comment
 comment:
     disqus: hexo-theme-hueman # enter disqus shortname here
     duoshuo: # enter duoshuo shortname here
+    youyan: # enter youyan uid here
 
 # Comment
 share: default # options: jiathis, bdshare, addtoany, default
@@ -52,7 +54,8 @@ share: default # options: jiathis, bdshare, addtoany, default
 plugins:
     fancybox: true # options: true, false
     scrollLoading: true # options: true, false
-    google_analytics:
+    google_analytics: # enter the tracking ID for your Google Analytics
+    baidu_analytics: # enter Baidu Analytics hash key
 
 # Miscellaneous
 miscellaneous:
@@ -68,7 +71,7 @@ miscellaneous:
 These configurations will be explained in the following chapters:
 * [Theme](https://github.com/ppoffice/hexo-theme-hueman/wiki/Theme)
 * [Widgets](https://github.com/ppoffice/hexo-theme-hueman/wiki/Widgets)
-* Search
+* [Search](https://github.com/ppoffice/hexo-theme-hueman/wiki/Search)
 * [Comment](https://github.com/ppoffice/hexo-theme-hueman/wiki/Comment)
 * [Share](https://github.com/ppoffice/hexo-theme-hueman/wiki/Share)
 * [Plugins](https://github.com/ppoffice/hexo-theme-hueman/wiki/Plugins)
