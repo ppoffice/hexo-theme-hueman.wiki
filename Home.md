@@ -13,6 +13,6 @@ Hueman is a [Hexo](http://hexo.io/) theme ported from AlxMedia's the WordPress t
   * [Miscellaneous](https://github.com/ppoffice/hexo-theme-hueman/wiki/Miscellaneous)
 * FAQ
 
-If you have any question about Hueman, please feel free to post an [Issue](https://github.com/ppoffice/hexo-theme-hueman/issues). 
+If you have any questions about Hueman, you can post it to [Issue Section](https://github.com/ppoffice/hexo-theme-hueman/issues). 
 
-[Contributions](https://github.com/ppoffice/hexo-theme-hueman/pulls) are also welcomed.
+And if you have a better idea about this theme, please feel free to make a [Pull Request](https://github.com/ppoffice/hexo-theme-hueman/pulls).
