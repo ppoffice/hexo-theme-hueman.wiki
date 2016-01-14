@@ -18,3 +18,13 @@ Please run these commands before `hexo deploy`:
 $ hexo clean
 $ rm -r .deploy_git
 ```
+
+### How to add secondary menu?
+You should look into posts' [front-matter](categories:
+- Sports
+- Baseball). Here is an example:
+```markdown
+categories:
+- Sports
+- Baseball
+```
