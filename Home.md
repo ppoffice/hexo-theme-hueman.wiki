@@ -6,7 +6,7 @@ Hueman is a [Hexo](http://hexo.io/) theme ported from AlxMedia's the WordPress t
 * [Configuration](https://github.com/ppoffice/hexo-theme-hueman/wiki/Configuration)
   * [Theme](https://github.com/ppoffice/hexo-theme-hueman/wiki/Theme)
   * [Widgets](https://github.com/ppoffice/hexo-theme-hueman/wiki/Widgets)
-  * Search
+  * [Search](https://github.com/ppoffice/hexo-theme-hueman/wiki/Search)
   * [Comment](https://github.com/ppoffice/hexo-theme-hueman/wiki/Comment)
   * [Share](https://github.com/ppoffice/hexo-theme-hueman/wiki/Share)
   * [Plugins](https://github.com/ppoffice/hexo-theme-hueman/wiki/Plugins)
