@@ -9,7 +9,7 @@ Hueman is a [Hexo](http://hexo.io/) theme ported from AlxMedia's the WordPress t
   * Search
   * Comment
   * Share
-  * Plugins
+  * [Plugins](https://github.com/ppoffice/hexo-theme-hueman/wiki/Plugins)
   * [Miscellaneous](https://github.com/ppoffice/hexo-theme-hueman/wiki/Miscellaneous)
 * FAQ
 
