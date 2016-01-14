@@ -3,12 +3,13 @@
 Hueman is a [Hexo](http://hexo.io/) theme ported from AlxMedia's the WordPress theme [Hueman](https://github.com/AlxMedia/hueman).
 
 * [Installation](https://github.com/ppoffice/hexo-theme-hueman/wiki/Installation)
-* Configuration
+* [Configuration](https://github.com/ppoffice/hexo-theme-hueman/wiki/Configuration)
   * Theme
   * Search
   * Comment
   * Share
   * Plugins
+  * Miscellaneous
 * FAQ
 
 If you have any question about Hueman, please feel free to post an [Issue](https://github.com/ppoffice/hexo-theme-hueman/issues). 
