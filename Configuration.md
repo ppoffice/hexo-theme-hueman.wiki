@@ -66,7 +66,7 @@ miscellaneous:
 ```
 
 These configurations will be explained in the following chapters:
-* Theme
+* [Theme](https://github.com/ppoffice/hexo-theme-hueman/wiki/Theme)
 * Search
 * Comment
 * Share
