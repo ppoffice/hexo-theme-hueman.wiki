@@ -70,6 +70,6 @@ These configurations will be explained in the following chapters:
 * [Widgets](https://github.com/ppoffice/hexo-theme-hueman/wiki/Widgets)
 * Search
 * Comment
-* Share
+* [Share](https://github.com/ppoffice/hexo-theme-hueman/wiki/Share)
 * [Plugins](https://github.com/ppoffice/hexo-theme-hueman/wiki/Plugins)
 * [Miscellaneous](https://github.com/ppoffice/hexo-theme-hueman/wiki/Miscellaneous)
