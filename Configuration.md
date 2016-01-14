@@ -67,6 +67,7 @@ miscellaneous:
 
 These configurations will be explained in the following chapters:
 * [Theme](https://github.com/ppoffice/hexo-theme-hueman/wiki/Theme)
+* [Widgets](https://github.com/ppoffice/hexo-theme-hueman/wiki/Widgets)
 * Search
 * Comment
 * Share
