@@ -10,7 +10,7 @@ widgets:
 ```
 
 ### Recent Posts
-Show the latest 5 posts in your sidebar. Thumbnails can be disabled by setting the [Theme Configuration](https://github.com/ppoffice/hexo-theme-hueman/wiki/Theme#thumbnail).
+Show the latest 5 posts in your sidebar. Thumbnails can be disabled in the [Theme Configuration](https://github.com/ppoffice/hexo-theme-hueman/wiki/Theme#thumbnail).
 
 ### Category
 Show categories in the sidebar.
