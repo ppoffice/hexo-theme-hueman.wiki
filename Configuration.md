@@ -69,7 +69,7 @@ These configurations will be explained in the following chapters:
 * [Theme](https://github.com/ppoffice/hexo-theme-hueman/wiki/Theme)
 * [Widgets](https://github.com/ppoffice/hexo-theme-hueman/wiki/Widgets)
 * Search
-* Comment
+* [Comment](https://github.com/ppoffice/hexo-theme-hueman/wiki/Comment)
 * [Share](https://github.com/ppoffice/hexo-theme-hueman/wiki/Share)
 * [Plugins](https://github.com/ppoffice/hexo-theme-hueman/wiki/Plugins)
 * [Miscellaneous](https://github.com/ppoffice/hexo-theme-hueman/wiki/Miscellaneous)
