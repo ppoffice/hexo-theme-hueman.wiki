@@ -1,13 +1,31 @@
 **Theme configurations** consist of two parts: `menu` and `customize`:
 
-```yaml
-# Menus
+## Menu
+![Menu](https://ooo.0o0.ooo/2016/01/13/56973400e4d94.png)
+
+Menus give you direct access to the archive, categories, custom pages, etc. You can create a menu simply by adding menu name and link address to the `menu` configuration section:
+
+```diff
 menu:
     Home: /hexo-theme-hueman/
-    # Delete this row if you don't want categories in your header nav bar
-    Categories:
     About: /hexo-theme-hueman/about/index.html
++   GitHub: https://github.com
+```
 
+> You can use both absolute addresses and relative addresses.
+
+Hueman provide an easy way to add categories to your menu. Just add `Categories:` and category menus with sub-category support will show in the menu.
+
+```diff
+menu:
+    Home: /hexo-theme-hueman/
++   Categories:
+    About: /hexo-theme-hueman/about/index.html
+```
+
+## Customize
+Customize configurations control the general appearance of your theme.
+```yaml
 # Customize
 customize:
     logo:
@@ -27,26 +45,24 @@ customize:
         weibo: /
         rss: /
 ```
+### Logo
+![Logo](https://ooo.0o0.ooo/2016/01/13/5697388b8b67f.png)
 
-## Menu
-![Menu](https://ooo.0o0.ooo/2016/01/13/56973400e4d94.png)
+You can replace the default logo with custom images. The `width` and `height` options define the size of the logo(in pixels), and `url` is the logo image file address.
 
-Menus give you direct access to the archive, categories, custom pages, etc. You can create a menu simply by adding menu name and link address to the `menu` configuration section:
+> Don't add units to `width` and `height`, these options only support pure numbers.
+
+### Theme Color
+![Theme Color](https://ooo.0o0.ooo/2016/01/14/56973b3fcbb23.png)
+
+This option affects the link color and social links area background color. Hex color values and RGB color values are accepted.
+
+### Highlight
+![Highlight](https://ooo.0o0.ooo/2016/01/14/56973bf1680d1.png)
+
+You can customize your code highlight styles in Hueman. Hueman supports more than 60 themes imported from [Highlight.js](https://github.com/isagalaev/highlight.js). You can go to `hueman/source/css/_highlight` folder to see available options.
 
 ```diff
-menu:
-    Home: /hexo-theme-hueman/
-    About: /hexo-theme-hueman/about/index.html
-+   GitHub: https://github.com
-```
-
-Note that you can use both absolute addresses and relative addresses.
-
-Hueman provide an easy way to add categories to your menu. Just add `Categories:` and category menus with sub-category support will show in the menu.
-
-```diff
-menu:
-    Home: /hexo-theme-hueman/
-+   Categories:
-    About: /hexo-theme-hueman/about/index.html
+- highlight: androidstudio
++ highlight: tomorrow
 ```
