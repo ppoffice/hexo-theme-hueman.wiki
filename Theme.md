@@ -41,8 +41,10 @@ logo:
 ### Theme Color
 This option affects the link color and social links area background color. Hex color values and RGB color values are accepted.
 
+![Theme Color](https://ooo.0o0.ooo/2016/01/14/5697a18731931.png)
+
 ```yaml
-theme_color: '#3b8dbd'
+theme_color: '#d35'
 ```
 
 ### Highlight
