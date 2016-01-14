@@ -10,7 +10,9 @@
   theme: hueman
   ```
 
-3. Don't forget to checkout the latest version once in a while (Optional):
+3. Rename `_config.yml.example` in the theme folder to `_config.yml`.
+
+4. Don't forget to checkout the latest version once in a while (Optional):
 
   ```
   $ cd themes/hueman
