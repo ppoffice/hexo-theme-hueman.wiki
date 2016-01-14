@@ -1,4 +1,4 @@
-Widgets show in the sidebar. Currently support widgets:
+Currently support widgets in Hueman:
 ```
 widgets:
     - recent_posts
