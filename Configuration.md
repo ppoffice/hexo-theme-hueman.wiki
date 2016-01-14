@@ -65,4 +65,10 @@ miscellaneous:
         Hexo: http://hexo.io
 ```
 
-These configurations will be explained in the following chapters.
+These configurations will be explained in the following chapters:
+* Theme
+* Search
+* Comment
+* Share
+* Plugins
+* Miscellaneous
