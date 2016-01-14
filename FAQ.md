@@ -26,3 +26,4 @@ categories:
 - Sports
 - Baseball
 ```
+This will render into Sports > Baseball.
