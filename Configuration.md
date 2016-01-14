@@ -71,5 +71,5 @@ These configurations will be explained in the following chapters:
 * Search
 * Comment
 * Share
-* Plugins
+* [Plugins](https://github.com/ppoffice/hexo-theme-hueman/wiki/Plugins)
 * [Miscellaneous](https://github.com/ppoffice/hexo-theme-hueman/wiki/Miscellaneous)
