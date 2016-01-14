@@ -2,7 +2,7 @@
 
 Hueman is a [Hexo](http://hexo.io/) theme ported from AlxMedia's the WordPress theme [Hueman](https://github.com/AlxMedia/hueman).
 
-* Installation
+* [Installation](https://github.com/ppoffice/hexo-theme-hueman/wiki/Installation)
 * Configuration
   * Theme
   * Search
