@@ -1,0 +1,15 @@
+(Attention: This documentation is for the unreleased version 0.2.0!)
+Hueman is a [Hexo](http://hexo.io/) theme ported from AlxMedia's the WordPress theme [Hueman](https://github.com/AlxMedia/hueman).
+
+* Installation
+* Configuration
+  * Theme
+  * Search
+  * Comment
+  * Share
+  * Plugins
+* FAQ
+
+If you have any question about Hueman, please feel free to post an [Issue](https://github.com/ppoffice/hexo-theme-hueman/issues). 
+
+[Contributions](https://github.com/ppoffice/hexo-theme-hueman/pulls) are also welcomed.
