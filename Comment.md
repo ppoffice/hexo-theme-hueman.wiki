@@ -36,5 +36,5 @@ Then you should enter your site's YouYan user ID in the configuration. The YouYa
 ![YouYan User ID](https://ooo.0o0.ooo/2016/01/14/56979c628177d.png)
 
 ```yaml
-duoshuo: hueman
+youyan: 6666666
 ```
