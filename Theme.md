@@ -91,7 +91,7 @@ favicon: favicon.png
 ### Social Links
 ![Social Links](https://ooo.0o0.ooo/2016/01/14/5697409c65849.png)
 
-Show social links in the top of your sidebar. Add link name and link address in the `social_links` configuration and an [FontAwesome](http://fontawesome.io/) icon will be picked for you. Available social link options are listed [here](http://fontawesome.io/icons/#brand).
+Show social links at the top of your sidebar. Add link name and link address in the `social_links` configuration and an [FontAwesome](http://fontawesome.io/) icon will be picked for you. Available social link options are listed [here](http://fontawesome.io/icons/#brand).
 
 ```diff
 social_links:
