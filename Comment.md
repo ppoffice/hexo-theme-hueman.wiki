@@ -27,7 +27,7 @@ duoshuo: hueman
 ### YouYan
 > ![YouYan](https://ooo.0o0.ooo/2016/01/14/56979c175e8c8.png)
 
-> YouYan comment box cannot be displayed in the local environment. Please deploy your site and see if the configuration takes effect.
+> YouYan comment box cannot be displayed under the local environment. Please deploy your site and see if the configuration takes effect.
 
 You need to hvae a [YouYan](http://www.uyan.cc/) account before using it in Hueman.
 
