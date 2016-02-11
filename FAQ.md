@@ -27,3 +27,17 @@ categories:
 - Baseball
 ```
 This will render into Sports > Baseball.
+
+### How to add meta tags for a specified post/page?
+
+You can add meta tags for each post/page through front-matter:
+
+```diff
+title: test post
+date: 2015-01-26 21:55:37
+tags:
+comments: false
++ meta:
++ - name="robots";content="noindex, follow"
++ - name="another-meta";value="hello world";enabled=false
+```
