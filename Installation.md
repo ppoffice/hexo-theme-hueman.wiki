@@ -12,9 +12,15 @@
 
 3. Rename `_config.yml.example` in the theme folder to `_config.yml`.
 
-4. Don't forget to checkout the latest version once in a while (Optional):
+4. (Optional) Don't forget to checkout the latest version once in a while:
 
   ```
   $ cd themes/hueman
   $ git pull
+  ```
+
+5. (Optional) To enable [Insight Search](https://github.com/ppoffice/hexo-theme-hueman/wiki/Search#insight-search) as your default search engine, you should also install `hexo-generator-json-content` from npm.
+
+  ```
+  $ npm install -S hexo-generator-json-content
   ```
