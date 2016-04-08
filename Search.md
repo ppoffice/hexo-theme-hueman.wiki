@@ -1,4 +1,17 @@
-Hueman uses Google as default search engine, you can change it to the following engines.
+### Insight Search
+![Insight Search](https://ooo.0o0.ooo/2016/04/08/5707c54e356ed.png)
+
+You can use <kbd>Esc</kbd> to close the search box, <kbd>↑</kbd>, <kbd>↓</kbd> to navigate between search results, and <kbd>Enter</kbd> to go to the selected result.
+
+```yml
+insight: true
+```
+
+> Attention: You need to install `hexo-generator-json-content` before using Insight Search.
+
+> ```
+> $ npm install -S hexo-generator-json-content
+> ```
 
 ### Swiftype
 > ![Swiftype](https://ooo.0o0.ooo/2016/01/14/5697a91de8f84.png)
