@@ -1,6 +1,7 @@
 Let's take a look at an example configuration file:
 
 ```yaml
+# Use 4 spaces instead of tab, if you got error.
 # Menus
 menu:
     Home: /hexo-theme-hueman/
