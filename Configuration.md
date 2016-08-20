@@ -4,10 +4,10 @@ Let's take a look at an example configuration file:
 # Use 4 spaces instead of tab, if you got error.
 # Menus
 menu:
-    Home: /hexo-theme-hueman/
+    Home: /
     # Delete this row if you don't want categories in your header nav bar
     Categories:
-    About: /hexo-theme-hueman/about/index.html
+    About: /about/index.html
 
 # Customize
 customize:
@@ -15,7 +15,7 @@ customize:
         width: 165
         height: 60
         url: images/logo-header.png
-    theme_color: '#3b8dbd'
+    theme_color: '#006bde'
     highlight: androidstudio
     sidebar: left # sidebar position, options: left, right
     thumbnail: true # enable posts thumbnail, options: true, false
@@ -49,13 +49,12 @@ comment:
     duoshuo: # enter duoshuo shortname here
     youyan: # enter youyan uid here
 
-# Comment
+# Share
 share: default # options: jiathis, bdshare, addtoany, default
 
 # Plugins
 plugins:
-    fancybox: true # options: true, false
-    scrollLoading: true # options: true, false
+    lightgallery: true # options: true, false
     google_analytics: # enter the tracking ID for your Google Analytics
     baidu_analytics: # enter Baidu Analytics hash key
 
