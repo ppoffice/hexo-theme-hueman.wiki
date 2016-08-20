@@ -1,15 +1,8 @@
-### Fancybox
-[Fancybox](http://fancybox.net/) is a jQuery plugin for multi-media displaying in a Mac-style "lightbox". Set `true` to the configuration will enable Fancybox.
+### LightGallery
+[lightgallery.js](https://sachinchoolur.github.io/lightgallery.js/) is a full featured javascript lightbox gallery with no dependencies. Set `true` to the configuration will enable LightGallery.
 
 ```yaml
-fancybox: true
-```
-
-### ScrollLoading
-[ScrollLoading](http://www.zhangxinxu.com/wordpress/2010/11/jquery%E9%A1%B5%E9%9D%A2%E5%9B%BE%E7%89%87%E7%AD%89%E5%85%83%E7%B4%A0%E6%BB%9A%E5%8A%A8%E5%8A%A8%E6%80%81%E5%8A%A0%E8%BD%BD%E5%AE%9E%E7%8E%B0/) is a scroll loading plugin which can load more images from ajax continuously while scrolling. Set `true` to the configuration will enable ScrollLoading.
-
-```yaml
-scrollLoading: true
+lightgallery: true
 ```
 
 ### Google Analytics
