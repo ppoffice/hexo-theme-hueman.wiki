@@ -86,6 +86,7 @@ Add a favicon for your site.
 
 ```yaml
 favicon: favicon.png
+e.g: if you put you images(favicon.png) in source/css/images, you've to use "css/image/favicon.png" as path.
 ```
 
 ### Social Links
