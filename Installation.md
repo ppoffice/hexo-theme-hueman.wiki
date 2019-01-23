@@ -10,7 +10,7 @@
   theme: hueman
   ```
 
-3. Rename `_config.yml.example` in the theme folder to `_config.yml`.
+3. Rename `_config.yml.example` in the theme folder to `_config.yml`. If you need to upload the `_config.yml` to your git repository, please remove `_config.yml` from the `.gitignore` file.
 
 4. (Optional) Don't forget to checkout the latest version once in a while:
 
