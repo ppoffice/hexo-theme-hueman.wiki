@@ -1,1 +1,1 @@
-- TODO
+- Multi author support: install [hexo-multiauthor](https://github.com/bob983/hexo-multiauthor) `npm i --save hexo-multiauthor`
