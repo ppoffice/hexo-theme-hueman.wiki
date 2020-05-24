@@ -1,5 +1,5 @@
 ### Open Graph
-About Open Graph: [Open Graph protocol](https://en.wikipedia.org/wiki/Facebook_Platform#Open_Graph_protocol)
+About Open Graph: [Open Graph protocol](https://ogp.me/)
 
 Available options are listed below:
 
